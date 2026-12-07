@@ -1,59 +1,55 @@
-# FEEDBACKLENS — PROPRIETARY PROJECT NOTICE
+# FEEDBACKLENS — PROPRIETARY RIGHTS NOTICE
 
-**Copyright © 2026 Swagata Sen. All rights reserved.**
+**Copyright © 2026 [SWAGATA SEN]. All rights reserved.**
 
-FeedbackLens is an independently developed portfolio project and a proposed product concept for customer-feedback analytics.
+FeedbackLens is an independently developed customer-feedback analytics project and proposed software product.
+
+Except for third-party materials identified separately in this repository, the original materials created by the project author are proprietary and reserved to the author.
 
 ## 1. Ownership
 
-Except for third-party materials expressly identified in this repository, the original materials created for FeedbackLens are the intellectual property of the project author.
+The project author retains all rights, title, and interest, to the extent protected by applicable law, in original FeedbackLens materials, including:
 
-These materials may include:
+- Original source code and software implementation.
+- Original documentation, reports, and written content.
+- Original interface designs, graphics, and visual assets.
+- Original project branding and presentation materials.
+- Original analytical implementations and project-specific code.
 
-- Original source code and scripts.
-- Original project documentation and written reports.
-- Original user-interface designs and visual assets.
-- Original branding, project name and presentation materials.
-- Original implementation and project-specific code structure.
+This notice does not claim exclusive ownership of general ideas, methods, concepts, algorithms, or techniques that are not protected by applicable intellectual-property law.
 
-## 2. Restrictions
+## 2. No general reuse permission
 
-No permission is granted to reproduce, republish, redistribute, commercially exploit, or create derivative works from the original FeedbackLens materials without prior written permission from the copyright holder, except where permitted by applicable law or by the applicable terms of a third-party platform.
+Except where permitted by applicable law or expressly authorised in writing by the project author, no licence is granted to reproduce, redistribute, republish, commercially exploit, or create derivative works from the original FeedbackLens materials.
 
-Viewing this repository for personal evaluation, learning, recruitment assessment, or portfolio review is welcome.
+Viewing the repository for personal learning, recruitment assessment, and portfolio evaluation is welcome.
 
-## 3. Third-party materials
+For permission to reuse original FeedbackLens materials, obtain written authorisation from the project author.
 
-This notice does not claim ownership of third-party datasets, trademarks, libraries, software packages, or other externally sourced materials.
+## 3. Third-party materials and dataset attribution
 
-In particular, the Google Play Store review dataset used in this project was sourced from:
+This project uses a third-party dataset published on Kaggle:
 
-**Kaggle: Zomato and Swiggy Play Store Reviews**
+**Dataset:** Zomato and Swiggy Play Store Reviews  
+**Publisher:** [Saloni Jhalani]  
+**Source:** https://www.kaggle.com/datasets/saloni1712/zomato-and-swiggy-play-store-reviews  
+**Original licence:** Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)  
+**Licence:** https://creativecommons.org/licenses/by-nd/4.0/
 
-Dataset source:
-https://www.kaggle.com/datasets/saloni1712/zomato-and-swiggy-play-store-reviews
+The original dataset and associated third-party rights are not owned by the FeedbackLens author.
 
-The dataset is identified by its publisher as licensed under the **Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)** licence.
+This proprietary notice does not replace, modify, or restrict the original dataset licence. Third-party libraries, trademarks, datasets, and other external materials remain subject to their respective owners' rights and applicable terms.
 
-Dataset rights remain with their respective rights holders and are governed by the original licence and any other applicable rights.
+## 4. Independent project disclaimer
 
-Licence:
-https://creativecommons.org/licenses/by-nd/4.0/
+FeedbackLens is an independent portfolio project. It is not affiliated with, sponsored by, or endorsed by the dataset publisher, Swiggy, or Zomato.
 
-FeedbackLens is an independent analytical project. The dataset creator, Swiggy and Zomato are not represented as sponsors, partners, or endorsers of this project.
+## 5. Permissions and contact
 
-## 4. No transfer of ownership
-
-Access to this repository does not transfer ownership of the original FeedbackLens materials or grant a general licence to reuse them.
-
-Any permissions granted by third-party platforms or applicable law remain unaffected.
-
-## 5. Contact and permissions
-
-For permission to reuse original FeedbackLens materials beyond the permitted scope, contact the project author through the contact details provided in the repository profile.
+Requests concerning the reuse or licensing of original FeedbackLens materials should be directed to the project author through the contact information available on the author's GitHub profile.
 
 ---
 
-**FeedbackLens — Independent Customer Feedback Analytics Project**
-
-All rights reserved, subject to applicable law and third-party rights.
+**FeedbackLens**  
+Independent Customer Feedback Analytics Project  
+**Copyright © 2026 [SWAGATA SEN]. All rights reserved.**
