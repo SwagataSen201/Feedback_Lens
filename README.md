@@ -5,7 +5,7 @@ FeedbackLens is a customer-feedback analytics project that explores Google Play 
 
 The project is designed as a portfolio case study demonstrating a structured analytics workflow—from raw review data to interpretable findings that can inform product and customer-experience decisions.
 
-> **Project status:** Data inspection, data cleaning, EDA, and NLP analysis have been completed. Power BI dashboard development and the final portfolio presentation are planned next.
+> **Project status:** Completed end-to-end — data inspection, data cleaning, EDA, NLP sentiment and theme analysis (`01_notebooks/`, `02_reports/`), comparative Power BI dashboard (`03_powerbi/`), and live interactive web application MVP (`04_web_app/`).
 
 ---
 
@@ -135,15 +135,11 @@ The NLP workflow included:
 The project is organised into dataset, notebook, and report folders. The following is the intended structure; dashboard and asset folders are to be populated as those stages are completed.
 
 ```text
-FeedbackLens/
+Feedback_Lens/
 │
-├── 1_Dataset/
-│   ├── raw data/
-│   └── processed data/
+├── 01_notebooks/                # Data cleaning, EDA & NLP sentiment/theme modeling notebooks
 │
-├── 2_Notebooks/
-│
-├── 3_Reports/
+├── 02_reports/                  # Analytical & technical documentation
 │   ├── dataset_inspection.md
 │   ├── swiggy_cleaning_report.md
 │   ├── zomato_cleaning_report.md
@@ -152,46 +148,49 @@ FeedbackLens/
 │   ├── swiggy_nlp_report.md
 │   └── zomato_nlp_report.md
 │
-├── 4_Assets/
-│   └── assets_report.md
+├── 03_powerbi/                  # Interactive Power BI executive report
+│   └── Feedback Lens Dashboard.pbix
 │
-├── 5_PowerBI/
-│   └── powerbi_report.md
+├── 04_web_app/                  # Interactive React + TypeScript product analytics web app
+│   ├── public/                  # Static assets & icons
+│   ├── src/                     # Dashboard views, CSV uploader, pain-point & opportunity modules
+│   ├── supabase/migrations/     # Database schema migrations
+│   ├── index.html
+│   └── package.json
 │
+├── LICENSE
 ├── README.md
 └── .gitignore
+
 ```
 
 ## 7. Tools and technologies
 
 The project workflow has used:
 
-- **Python** — analysis and data processing.
-- **Pandas** — tabular data inspection and cleaning.
-- **NumPy** — numerical operations.
-- **Matplotlib / Seaborn** — exploratory visualisation.
-- **NLTK** — tokenisation and stopword processing.
-- **VADER Sentiment** — lexicon-based sentiment analysis.
-- **Jupyter Notebook** — reproducible analysis workflow.
-- **Visual Studio Code** — development environment.
-- **Git and GitHub** — version control and project documentation.
-- **Power BI Desktop** — planned dashboard development.
-- **Lovable** - prototype development.
+* **Python** — analysis and data processing.
+* **Pandas** — tabular data inspection and cleaning.
+* **NumPy** — numerical operations.
+* **Matplotlib / Seaborn** — exploratory visualisation.
+* **NLTK** — tokenisation and stopword processing.
+* **VADER Sentiment** — lexicon-based sentiment analysis.
+* **Jupyter Notebook** — reproducible analysis workflow.
+* **Visual Studio Code** — development environment.
+* **Git and GitHub** — version control and project documentation.
+* **Power BI Desktop** — interactive executive dashboard (`03_powerbi/`).
+* **Bolt.new (React, TypeScript, Tailwind CSS)** — interactive product analytics web application (`04_web_app/`).
 
-## 8. Planned deliverables
+## 8. Completed deliverables
 
-- A documented and reproducible analysis workflow.
-- A comparative Swiggy and Zomato Power BI dashboard.
-- Supporting dashboard assets and visual documentation.
-- A portfolio-ready project presentation.
-
-These deliverables will be added as they are completed.
+* A documented and reproducible Python NLP & EDA workflow (`01_notebooks/` and `02_reports/`).
+* A comparative Swiggy and Zomato Power BI dashboard (`03_powerbi/Feedback Lens Dashboard.pbix`).
+* A live interactive FeedbackLens web application MVP (`04_web_app/`): **[Launch Live Web App](https://feedbacklens-ai-plat-bqa0.bolt.host/overview)** 
 
 ## 9. Author and project status
 
 FeedbackLens is an independent portfolio project developed to demonstrate practical skills in data analytics, exploratory analysis, natural language processing, and business-focused insight communication.
 
-**Current status:** Data inspection, cleaning, EDA, and NLP analysis completed. Power BI dashboard development is the next planned stage.
+**Current status:** Completed end-to-end — Python data cleaning, EDA, and NLP sentiment/theme analysis (`01_notebooks/`, `02_reports/`), comparative Power BI dashboard (`03_powerbi/`), and live interactive web application MVP (`04_web_app/`).
 
 ---
 
