@@ -9,6 +9,12 @@ The project is designed as a portfolio case study demonstrating a structured ana
 
 ---
 
+## Full Case Study
+
+The GitHub repository contains the technical implementation and supporting project files. The Notion case study provides the complete analytical narrative.
+
+**Case Study:** **[FeedBack Lens Case Study](https://app.notion.com/p/FeedbackLens-AI-Powered-Customer-Feedback-Intelligence-Platform-4095ad086f5880dd9696d0d1f7e14f54?source=copy_link)**
+
 ## 1. Project objectives
 
 - Examine customer ratings and review patterns for Swiggy and Zomato.
